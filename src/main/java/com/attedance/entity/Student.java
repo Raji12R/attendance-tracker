@@ -12,11 +12,11 @@ public class Student {
     private Long id;
     private String name;
     private String department;
-    private int year;
+    private Integer year;
     
     public Student(){
     }
-    public Student(Long id,String name,String department,int year){
+    public Student(Long id,String name,String department,Integer year){
         this.id=id;
         this.name=name;
         this.department=department;
@@ -40,10 +40,10 @@ public class Student {
     public void setDepartment(String department){
         this.department=department;
     }
-    public int getYear(){
+    public Integer getYear(){
         return year;
     }
-    public void setYear(int year){
+    public void setYear(Integer year){
         this.year=year;
     }
 }

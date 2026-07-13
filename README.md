@@ -1,7 +1,7 @@
 # Student Attendance Tracker
 
 ## Tech Stack
-- Frontend: React (to be implemented)
+- Frontend: HTML, CSS, Java Script
 - Backend: Spring Boot
 - Database: MySQL
 
